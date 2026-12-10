@@ -1,6 +1,7 @@
 # Accounting & Financial Analytics Portfolio
 ![Accounting Journal Entries](https://www.lifeder.com/wp-content/uploads/2018/12/Asientos-de-diario-696x435.jpg)
-**Python | Pandas | NumPy | Matplotlib | Seaborn | Plotly | Excel | ReportLab**
+
+
 
 ## Project Overview
 
